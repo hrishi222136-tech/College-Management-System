@@ -3,11 +3,11 @@
 const SEED = (() => {
   const N = [
     "Hrishi Kumar Prajapati",
-    "Priya Verma",
-    "Rohan Gupta",
-    "Sneha Singh",
-    "Vikram Yadav",
-    "Ananya Mishra",
+    "Sachin Kumar Prajapati",
+    "Diwakar Jayaswa",
+    "Prince",
+    "Sani",
+    "Diksha Mishra",
     "Karan Patel",
     "Neha Tiwari",
     "Arjun Reddy",
@@ -16,12 +16,12 @@ const SEED = (() => {
   const C = [
     "BCA",
     "BCA",
+    "BCA",
+    "BCA",
+    "BCA",
+    "BCA",
     "BBA",
     "BCA",
-    "B.Sc IT",
-    "BCA",
-    "BBA",
-    "B.Sc IT",
     "BCA",
     "BBA",
   ];
@@ -31,7 +31,7 @@ const SEED = (() => {
     course: C[i],
     sem: String(1 + (i % 6)),
     email: n.split(" ")[0].toLowerCase() + "@unskills.edu",
-    phone: "98765000" + (10 + i),
+    phone: "8736095491" + (10 + i),
     address: "Lucknow, UP",
     status: i == 8 ? "Inactive" : "Active",
   }));
@@ -51,7 +51,7 @@ const SEED = (() => {
   }));
   const courses = [
     ["BCA", "3 Years", 120, "Mr. Ankit Vishwakarma"],
-    ["BBA", "3 Years", 90, "Dr. Sunita Rao"],
+
     ["B.Sc IT", "3 Years", 60, "Akhil Sir"],
   ].map((c, i) => ({
     id: "C0" + (i + 1),
@@ -85,14 +85,7 @@ const SEED = (() => {
       "Room 101",
       "BCA",
     ],
-    [
-      "Wednesday",
-      "11:00 - 12:00",
-      "Mathematics",
-      "Prof. Kavita Nair",
-      "Room 105",
-      "BCA",
-    ],
+   
     [
       "Thursday",
       "10:00 - 11:00",
